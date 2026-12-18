@@ -1,16 +1,16 @@
 skip TATAMOTORS: no data
 
 ===== NO VOLUME FILTER (comparison) =====
-Trades            : 825
+Trades            : 818
 Win rate          : 51.0%
 Avg win / loss (R): 0.90 / -0.83
-Expectancy (R)    : 0.052
+Expectancy (R)    : 0.054
 Profit factor     : 1.13
-Avg return/trade  : 0.35%
-Points captured   : avg 4.32 per trade, total 3568 (avg win 75.05, avg loss -69.38)
+Avg return/trade  : 0.34%
+Points captured   : avg 4.63 per trade, total 3785 (avg win 76.23, avg loss -69.83)
 Avg days held     : 12.0
-Max drawdown (R)  : -35.1
-Exit reasons      : {'time': 480, 'stop': 241, 'target': 81, 'gap_stop': 23}
+Max drawdown (R)  : -34.1
+Exit reasons      : {'time': 474, 'stop': 241, 'target': 82, 'gap_stop': 21}
 RELIANCE     trades: 5
 TCS          trades: 7
 HDFCBANK     trades: 6
@@ -18,9 +18,9 @@ ICICIBANK    trades: 2
 INFY         trades: 4
 BHARTIARTL   trades: 3
 ITC          trades: 10
-SBIN         trades: 6
+SBIN         trades: 5
 LT           trades: 8
-HINDUNILVR   trades: 10
+HINDUNILVR   trades: 11
 KOTAKBANK    trades: 7
 AXISBANK     trades: 1
 BAJFINANCE   trades: 4
@@ -34,7 +34,7 @@ POWERGRID    trades: 4
 ONGC         trades: 2
 TATASTEEL    trades: 3
 JSWSTEEL     trades: 5
-M&M          trades: 11
+M&M          trades: 10
 ADANIPORTS   trades: 3
 COALINDIA    trades: 7
 BAJAJFINSV   trades: 3
@@ -59,63 +59,63 @@ HDFCLIFE     trades: 6
 BAJAJ-AUTO   trades: 7
 
 ===== ALL TRADES =====
-Trades            : 253
-Win rate          : 55.3%
-Avg win / loss (R): 0.79 / -0.87
-Expectancy (R)    : 0.049
+Trades            : 252
+Win rate          : 55.2%
+Avg win / loss (R): 0.80 / -0.87
+Expectancy (R)    : 0.050
 Profit factor     : 1.13
-Avg return/trade  : 0.23%
-Points captured   : avg -1.13 per trade, total -285 (avg win 62.35, avg loss -79.77)
+Avg return/trade  : 0.24%
+Points captured   : avg -0.47 per trade, total -118 (avg win 64.00, avg loss -79.77)
 Avg days held     : 12.0
 Max drawdown (R)  : -10.5
-Exit reasons      : {'time': 150, 'stop': 71, 'target': 25, 'gap_stop': 7}
+Exit reasons      : {'time': 148, 'stop': 71, 'target': 26, 'gap_stop': 7}
 
-===== FIRST HALF (before 2022-04-25) =====
+===== FIRST HALF (before 2022-09-01) =====
 Trades            : 126
-Win rate          : 52.4%
-Avg win / loss (R): 0.93 / -0.90
-Expectancy (R)    : 0.058
-Profit factor     : 1.14
-Avg return/trade  : 0.25%
-Points captured   : avg -2.74 per trade, total -345 (avg win 43.80, avg loss -53.93)
-Avg days held     : 11.5
+Win rate          : 51.6%
+Avg win / loss (R): 0.92 / -0.90
+Expectancy (R)    : 0.041
+Profit factor     : 1.09
+Avg return/trade  : 0.16%
+Points captured   : avg -6.61 per trade, total -833 (avg win 44.25, avg loss -60.81)
+Avg days held     : 11.4
 Max drawdown (R)  : -7.9
-Exit reasons      : {'time': 70, 'stop': 37, 'target': 14, 'gap_stop': 5}
+Exit reasons      : {'time': 69, 'stop': 37, 'target': 14, 'gap_stop': 6}
 
-===== SECOND HALF (from 2022-04-25) =====
-Trades            : 127
-Win rate          : 58.3%
-Avg win / loss (R): 0.67 / -0.84
-Expectancy (R)    : 0.040
-Profit factor     : 1.11
-Avg return/trade  : 0.21%
-Points captured   : avg 0.47 per trade, total 60 (avg win 78.89, avg loss -109.03)
+===== SECOND HALF (from 2022-09-01) =====
+Trades            : 126
+Win rate          : 58.7%
+Avg win / loss (R): 0.69 / -0.84
+Expectancy (R)    : 0.060
+Profit factor     : 1.17
+Avg return/trade  : 0.31%
+Points captured   : avg 5.67 per trade, total 715 (avg win 81.35, avg loss -102.02)
 Avg days held     : 12.5
 Max drawdown (R)  : -10.5
-Exit reasons      : {'time': 80, 'stop': 34, 'target': 11, 'gap_stop': 2}
+Exit reasons      : {'time': 79, 'stop': 34, 'target': 12, 'gap_stop': 1}
 
 By year (expectancy in R):
             count   mean
 entry_date              
 2015           10  0.020
 2016           13 -0.535
-2017           29  0.281
+2017           27  0.259
 2018           14 -0.169
 2019           19  0.119
 2020           13  0.419
 2021           25 -0.135
-2022           19  0.133
-2023           30  0.354
+2022           18  0.104
+2023           31  0.348
 2024           23 -0.088
 2025           38  0.032
-2026           20 -0.168
+2026           21 -0.066
 
 Does a longer hold help? (same signals, different time limit)
  max_hold_days  trades  win_rate_pct  expectancy_R  profit_factor  avg_points  avg_days_held
-             5     261          48.7        -0.020           0.92       -2.58            4.8
-            10     258          52.3         0.025           1.07       -2.71            8.8
-            15     253          55.3         0.049           1.13       -1.13           12.0
-            20     252          50.0         0.041           1.10       -6.93           14.8
+             5     257          48.6        -0.022           0.91       -2.66            4.8
+            10     255          51.8         0.019           1.05       -2.97            8.8
+            15     252          55.2         0.050           1.13       -0.47           12.0
+            20     251          49.4         0.035           1.08       -6.59           14.8
 
 ===== SCANNER: breakout on latest bar =====
 No stock broke its lower high on the latest bar with volume.
